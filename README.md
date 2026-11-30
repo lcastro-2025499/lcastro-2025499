@@ -1,22 +1,10 @@
 <div align="center">
   <img src="assets\GithubProfile.webp" alt="Kirby animation" width="100%" />
 </div>
-<p data-importer="text" align="center">Have a coffee while the animation loads c: ☕</p>
 
-<h1 data-importer="text" align="left">📈 Stats</h1>
+#
 
-<table width="100%">
-  <tr>
-    <td align="center" valign="top" width="50%">
-      <img src="https://ghstats.dev/api/card?username=lcastro-2025499&theme=catppuccin&hide_border=true&hide_title=true&border_radius=0&hide=stars%2Cissues%2Cactive_day%2Cfollowers%2Crepos" alt="Stats Card" />
-    </td>
-    <td align="center" valign="top" width="50%">
-      <img src="https://ghstats.dev/api/sparkline?username=lcastro-2025499&theme=catppuccin&days=90&width=500&height=80&hide_border=true" alt="Contribution Sparkline" />
-        <br/>
-      <img src="https://ghstats.dev/api/langs?username=lcastro-2025499&theme=catppuccin&hide_border=true&hide_title=true&layout=donut" alt="Top Languages" />
-    </td>
-  </tr>
-</table>
+[![lcastro-2025499's GitHubCard](https://githubcard.com/lcastro-2025499.svg?d=EkKKUZnhocBf)](https://githubcard.com/lcastro-2025499/card?utm_source=github&utm_medium=readme)
 
 #
 
